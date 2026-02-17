@@ -1,27 +1,38 @@
-# Placement Package Prediction – Linear Regression (Baseline)
+# Placement Package Prediction – Linear Regression (From Scratch + Optimized)
 
-This project implements **Simple Linear Regression** from scratch using **Python and NumPy**, and also experiments with **scikit-learn**.
-
-## What I did
-- Visualized the relationship between CGPA and Placement Package  
-- Implemented Simple Linear Regression (from scratch + sklearn)  
-- Evaluated the model using R² score (baseline ≈ 0.37)  
-- Observed that the relationship is not perfectly linear  
-
-## Tech Stack
-- Python  
-- NumPy  
-- Pandas  
-- Matplotlib  
-- Seaborn  
-- scikit-learn  
+This project implements **Simple Linear Regression** to predict placement package based on CGPA.  
+I have implemented the model **from scratch** and also an **optimized version using Gradient Descent**.
 
 ## Files
-- `Linear_regression.ipynb` – Notebook with implementation & experiments  
-- `Placements_Dataset.csv` – Dataset used  
+- `Linear_regression.ipynb`  
+  Implementation of Simple Linear Regression from scratch (closed-form / normal equation style logic)
 
-## Next Steps
-- Polynomial Regression  
-- Multiple Linear Regression  
-- Model comparison  
+- `Linear_regression_Optimise.ipynb`  
+  Optimized implementation using **Gradient Descent from scratch** (no ML libraries for training)
+
+- `check.ipynb`  
+  Quick testing / experimentation notebook
+
+- `Placements_Dataset.csv`  
+  Dataset containing CGPA vs placement package
+
+## Concepts Covered
+- Simple Linear Regression  
+- Cost function (MSE)  
+- Gradient Descent (from scratch)  
+- Learning rate & convergence  
+- Model evaluation (R² score)  
+- Data visualization
+
+## How to Run
+1. Clone the repository  
+2. Open the notebooks in Jupyter / VS Code  
+3. Run cells in order
+
+## What I Learned
+- How linear regression actually works internally  
+- How gradient descent updates weights step-by-step  
+- Why feature scaling and learning rate matter  
+- Difference between closed-form solution and iterative optimization  
+
 
